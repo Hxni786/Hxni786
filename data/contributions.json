@@ -1,6 +1,6 @@
 {
   "username": "Hxni786",
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-26",
   "days": [
     {
       "date": "2025-12-21",
@@ -1849,12 +1849,17 @@
     },
     {
       "date": "2026-12-25",
+      "level": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-12-26",
       "level": 0,
       "count": 0
     }
   ],
-  "total": 520,
-  "current_streak": 10,
+  "total": 522,
+  "current_streak": 11,
   "longest_streak": 107,
   "best_day": {
     "date": "2026-04-15",
